@@ -676,7 +676,7 @@ G1 收集器的运作大致分为以下几个步骤：
 
 #### G1中对象回收过程
 
-<img src="D:\doc\my\studymd\LearningNotes\interview\images\object_lifecycle_g1.svg" style="zoom: 25%;" />
+<img src=".\images\object_lifecycle_g1.svg" style="zoom: 25%;" />
 
 
 

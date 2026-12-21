@@ -10,5 +10,5 @@
 - rocketmq学习
 - kafka学习
 - dubbo学习
-- agent学习
+- ai学习
   
